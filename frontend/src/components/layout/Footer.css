@@ -1,0 +1,8 @@
+.footer { background: var(--bg2); border-top: 1px solid var(--border); padding: 48px 5%; text-align: center; }
+.footer__inner { max-width: 1200px; margin: 0 auto; }
+.footer__logo { font-family: 'Syne', sans-serif; font-size: 1.4rem; font-weight: 800; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 8px; }
+.footer__sub { color: var(--text3); font-size: 0.875rem; margin-bottom: 24px; }
+.footer__links { display: flex; justify-content: center; gap: 24px; margin-bottom: 28px; flex-wrap: wrap; }
+.footer__link { background: none; border: none; color: var(--text3); font-size: 0.875rem; cursor: pointer; transition: color 0.2s; }
+.footer__link:hover { color: var(--accent); }
+.footer__copy { font-size: 0.8rem; color: var(--text3); }

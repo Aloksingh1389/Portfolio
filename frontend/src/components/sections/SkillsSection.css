@@ -1,0 +1,20 @@
+.skills__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap: 24px; }
+.skills__card { transition: transform 0.3s; }
+.skills__card:hover { transform: translateY(-4px); }
+.skills__icon {
+  width: 44px; height: 44px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem; margin-bottom: 16px;
+}
+.skills__icon--blue   { background: rgba(59,130,246,0.1); }
+.skills__icon--cyan   { background: rgba(6,182,212,0.1); }
+.skills__icon--green  { background: rgba(16,185,129,0.1); }
+.skills__icon--orange { background: rgba(245,158,11,0.1); }
+.skills__icon--purple { background: rgba(139,92,246,0.1); }
+.skills__icon--red    { background: rgba(239,68,68,0.1); }
+.skills__category { font-size: 1rem; font-weight: 600; margin-bottom: 16px; }
+.skills__tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.skills__tag {
+  background: var(--bg3); border: 1px solid var(--border);
+  color: var(--text2); padding: 4px 12px; border-radius: 6px; font-size: 0.78rem;
+}
