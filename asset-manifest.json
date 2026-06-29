@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/Aloksingh1389/Portfolio/static/css/main.d0b11ab3.css",
+    "main.js": "/Aloksingh1389/Portfolio/static/js/main.3174031a.js",
+    "static/media/alok.png": "/Aloksingh1389/Portfolio/static/media/alok.307f655ac7e54aca6535.png",
+    "index.html": "/Aloksingh1389/Portfolio/index.html",
+    "main.d0b11ab3.css.map": "/Aloksingh1389/Portfolio/static/css/main.d0b11ab3.css.map",
+    "main.3174031a.js.map": "/Aloksingh1389/Portfolio/static/js/main.3174031a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d0b11ab3.css",
+    "static/js/main.3174031a.js"
+  ]
+}
